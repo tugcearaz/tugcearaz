@@ -27,6 +27,12 @@ Bartın Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Verit
 | [STM32 FSM LED Kontrolü](https://github.com/tugcearaz/stm32-fsm-led-control) | Timer kesmeli durum makinesi, debounce ve Flash'a kalıcı ayar kaydı | C · STM32 HAL |
 | [Biometric System Analysis](https://github.com/tugcearaz/biometric-system-analysis) | Parmak izi tabanlı biyometrik sistemin FAR, FRR ve EER analizi | Python · NumPy · Matplotlib |
 
+### Veritabanı Çalışmaları
+
+| Çalışma | Açıklama | Teknolojiler |
+|---|---|---|
+| [SQL Server DBA Practice](https://github.com/tugcearaz/sql-server-dba-practice) | DBA stajında AdventureWorks üzerinde uyguladığım konular: yedekleme ve point-in-time recovery, kullanıcı ve yetki yönetimi, SQL Server Audit, DMV ile performans izleme | T-SQL · SQL Server · SSMS |
+
 ### Teknolojiler
 
 **Diller:** Python · C · C# · PHP · JavaScript · SQL
