@@ -5,3 +5,36 @@ Final-year Computer Engineering student at Bartın University and Database Admin
 Bartın Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Veritabanı Yönetimi stajyeriyim. İlişkisel veritabanları (SQL Server, PostgreSQL) ve tıbbi görüntü analizi için derin öğrenme modelleri üzerine çalışıyorum.
 
 [LinkedIn](http://linkedin.com/in/tugcenur-araz-917944294)
+
+---
+
+### Aktif Projeler
+
+| Proje | Açıklama | Teknolojiler |
+|---|---|---|
+| [OsteoVision](https://github.com/tugcearaz/OsteoVision) | Diz röntgenlerinden osteoartrit derecelendirme (bitirme projesi). YOLO11n ile eklem tespiti, ResNet18 ile KL 0–4 sınıflandırma, Grad-CAM ile açıklanabilirlik; hasta ve doktor panelli web uygulaması | Python · PyTorch · YOLO · Streamlit |
+| [ROS 2 Çizgi İzleyen Robot](https://github.com/tugcearaz/ros2-line-follower-robot) | Çizgiyi algılayıp üzerinde ilerleyen robot | ROS 2 · Python |
+
+### Öne Çıkan Projeler
+
+| Proje | Açıklama | Teknolojiler |
+|---|---|---|
+| [LinkGuard](https://github.com/tugcearaz/linkguard-malicious-url-detection) | Haber sitelerinde zararlı bağlantı tespiti. Random Forest ile %95,4 doğruluk | Python · scikit-learn · Streamlit |
+| [Heart Disease Prediction](https://github.com/tugcearaz/heart-disease-prediction) | UCI veri setiyle kalp hastalığı tahmini; dört modelin karşılaştırması (en iyi: Random Forest, 0,91 AUC) | Python · scikit-learn · Pandas |
+| [Online Çiçek Satış Sitesi](https://github.com/tugcearaz/online_cicek_satis_projesi) | E-ticaret sitesi. 11 tablo, 5 trigger ve 40'tan fazla stored procedure ile veritabanı ağırlıklı yapı | PHP · MySQL · JavaScript |
+| [DailyHub](https://github.com/tugcearaz/DailyHub) | Haber, hava durumu, döviz ve bulut senkronlu yapılacaklar listesi uygulaması | C# · .NET MAUI · Firebase |
+| [SmartCalc](https://github.com/tugcearaz/SmartCalc) | Kredi hesaplama, VKİ hesaplama ve renk seçici içeren çok sayfalı uygulama | C# · .NET MAUI |
+| [STM32 FSM LED Kontrolü](https://github.com/tugcearaz/stm32-fsm-led-control) | Timer kesmeli durum makinesi, debounce ve Flash'a kalıcı ayar kaydı | C · STM32 HAL |
+| [Biometric System Analysis](https://github.com/tugcearaz/biometric-system-analysis) | Parmak izi tabanlı biyometrik sistemin FAR, FRR ve EER analizi | Python · NumPy · Matplotlib |
+
+### Teknolojiler
+
+**Diller:** Python · C · C# · PHP · JavaScript · SQL
+
+**Yapay Zekâ ve Veri:** PyTorch · YOLO · OpenCV · scikit-learn · Pandas · NumPy
+
+**Veritabanı:** SQL Server · PostgreSQL · MySQL · SQLite · Firebase
+
+**Uygulama ve Gömülü:** Streamlit · .NET MAUI · STM32 · ROS 2
+
+**Araçlar:** Git · Google Colab · Visual Studio · STM32CubeIDE
