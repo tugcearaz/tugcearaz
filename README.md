@@ -31,7 +31,7 @@ Bartın Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Verit
 
 | Çalışma | Açıklama | Teknolojiler |
 |---|---|---|
-| [SQL Server Health Monitor](https://github.com/tugcearaz/SQL-Server-Health-Monitor) | Birden fazla SQL Server'ı tek merkezden izleyen sistem: otomatik yedekleme, 10 sağlık kontrolü, dakikalık performans geçmişi (13 ay saklama), olay takibi ve e-posta alarmı, indeks bakımı, Grafana panelleri | T-SQL · SQL Server Agent · Grafana |
+| [SQL Server Health Monitor](https://github.com/tugcearaz/SQLServer-Health-Monitor) | Birden fazla SQL Server'ı tek merkezden izleyen sistem: otomatik yedekleme, 10 sağlık kontrolü, dakikalık performans geçmişi (13 ay saklama), olay takibi ve e-posta alarmı, indeks bakımı, Grafana panelleri | T-SQL · SQL Server Agent · Grafana |
 | [SQL Server DBA Practice](https://github.com/tugcearaz/sql-server-dba-practice) | DBA stajında AdventureWorks üzerinde uyguladığım konular: yedekleme ve point-in-time recovery, kullanıcı ve yetki yönetimi, SQL Server Audit, DMV ile performans izleme | T-SQL · SQL Server · SSMS |
 
 ### Teknolojiler
