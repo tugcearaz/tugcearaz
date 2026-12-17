@@ -20,6 +20,7 @@ Bartın Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Verit
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
 | [LinkGuard](https://github.com/tugcearaz/linkguard-malicious-url-detection) | Haber sitelerinde zararlı bağlantı tespiti. Random Forest ile %95,4 doğruluk | Python · scikit-learn · Streamlit |
+| [Yangın ve Duman Sınıflandırma](https://github.com/tugcearaz/fire-smoke-classification) | Görüntülerde yangın ve duman tespiti (ekip projesi). MobileNetV2 ile transfer öğrenme, beş optimizasyon algoritmasının karşılaştırması; testte %94,8 doğruluk | Python · TensorFlow · Keras |
 | [Heart Disease Prediction](https://github.com/tugcearaz/heart-disease-prediction) | UCI veri setiyle kalp hastalığı tahmini; dört modelin karşılaştırması (en iyi: Random Forest, 0,91 AUC) | Python · scikit-learn · Pandas |
 | [Online Çiçek Satış Sitesi](https://github.com/tugcearaz/online_cicek_satis_projesi) | E-ticaret sitesi. 11 tablo, 5 trigger ve 40'tan fazla stored procedure ile veritabanı ağırlıklı yapı | PHP · MySQL · JavaScript |
 | [DailyHub](https://github.com/tugcearaz/DailyHub) | Haber, hava durumu, döviz ve bulut senkronlu yapılacaklar listesi uygulaması | C# · .NET MAUI · Firebase |
